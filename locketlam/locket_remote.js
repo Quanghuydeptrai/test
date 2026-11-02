@@ -10,7 +10,8 @@
 const ua = ($request && $request.headers && ($request.headers["User-Agent"] || $request.headers["user-agent"])) || "";
 let obj = JSON.parse($response.body);
 
-if (ua.includes("Locket")) {
+// Luôn áp dụng cho project locket-4252a
+if (true) {
   obj.Attention = "Chúc mừng bạn! Vui lòng không bán hoặc chia sẻ cho người khác!";
   obj.entries = obj.entries || {};
 
@@ -117,10 +118,10 @@ if (ua.includes("Locket")) {
   // 3. Cấu hình Camera, Video & Tải lên HD
   // ==========================================
   const cameraConfig = {
-    "gold_max_duration": 30,
-    "goldMaxDuration": 30,
-    "max_duration": 30,
-    "maxDuration": 30,
+    "gold_max_duration": 60,
+    "goldMaxDuration": 60,
+    "max_duration": 60,
+    "maxDuration": 60,
     "ultra_wide": true,
     "ultraWide": true,
     "volume_button": true,
@@ -134,15 +135,15 @@ if (ua.includes("Locket")) {
 };
 
   const cameraRollConfig = {
-    "gold_max_duration": 30,
-    "goldMaxDuration": 30,
-    "video_max_duration": 30,
-    "videoMaxDuration": 30,
-    "max_duration": 30,
-    "maxDuration": 30,
-    "trim_max_duration": 30,
-    "trimMaxDuration": 30,
-    "camera_roll_max_duration": 30,
+    "gold_max_duration": 60,
+    "goldMaxDuration": 60,
+    "video_max_duration": 60,
+    "videoMaxDuration": 60,
+    "max_duration": 60,
+    "maxDuration": 60,
+    "trim_max_duration": 60,
+    "trimMaxDuration": 60,
+    "camera_roll_max_duration": 60,
     "quality_mbps": 0.9,
     "qualityMbps": 0.9,
     "flash_button": true
