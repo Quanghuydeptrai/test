@@ -152,7 +152,7 @@ if (true) {
     "ultraWide": true,
     "volume_button": true,
     "volumeButton": true,
-    "flash_button": false,
+    "flash_button": true,
     "telephoto": true,
     "srgb": true,
     "lanczos": true,
@@ -174,7 +174,7 @@ if (true) {
     "camera_roll_max_duration": 60,
     "quality_mbps": 0.9,
     "qualityMbps": 0.9,
-    "flash_button": false
+    "flash_button": true
 };
 
   const livePhotosConfig = {
@@ -192,58 +192,115 @@ if (true) {
     "sheet_filters": [
         {
             "title": {
-                "en": "Khung",
-                "vi": "Khung",
-                "vn": "Khung"
+                "en": "Khung"
             },
             "filter_ids": [
-                "Không gian xanh",
-                "Ngôi sao hồng",
-                "Hải cẩu dangiu",
-                "Shin chan",
-                "Kitty viền hồng",
-                "Hello Kitty"
+                "easter_bunney_cutout",
+                "santa_cutout",
+                "elf_cutout",
+                "easter_chick_cutout",
+                "sweet_hearts",
+                "frosty"
             ]
         },
         {
             "title": {
-                "en": "TikTok",
-                "vi": "TikTok",
-                "vn": "TikTok"
+                "en": "Photobooth"
             },
             "filter_ids": [
-                "Trend Tíc Tóc",
-                "Locket Việt Nam"
+                "disco_lights",
+                "princess",
+                "happy_birthday",
+                "cash_money",
+                "slimed"
             ]
         },
         {
             "title": {
-                "en": "Photobooth",
-                "vi": "Photobooth",
-                "vn": "Photobooth"
+                "en": "Costumes"
             },
             "filter_ids": [
-                "Khung Hello Kitty",
-                "Locket Việt Nam",
-                "Sao lấp lánh",
-                "Khủng long vàng",
-                "Công chúa"
+                "wedding",
+                "cowboy_cowgirl",
+                "giraffe",
+                "clown"
+            ]
+        },
+        {
+            "title": {
+                "en": "Cute"
+            },
+            "filter_ids": [
+                "cutesy",
+                "sticker_face",
+                "flower_crown",
+                "love_bug"
+            ]
+        },
+        {
+            "title": {
+                "en": "Looks"
+            },
+            "filter_ids": [
+                "bowling_ball",
+                "blonde_bleached",
+                "beard",
+                "bob_cut",
+                "buns",
+                "tatted",
+                "mohawk",
+                "braces",
+                "bye_brows"
+            ]
+        },
+        {
+            "title": {
+                "en": "Goofy"
+            },
+            "filter_ids": [
+                "okay_wig",
+                "influencer",
+                "looks_maxxing",
+                "toothless"
             ]
         }
     ],
     "picker_filters": [
-        "Khung Hello Kitty",
-        "Kitty viền hồng",
-        "Shin chan",
-        "Không gian xanh",
-        "Ngôi sao hồng",
-        "Hải cẩu dangiu",
-        "Sao lấp lánh",
-        "Khủng long vàng",
-        "Công chúa",
-        "Trend Tíc Tóc",
-        "Locket Việt Nam",
-        "Hello Kitty"
+        "easter_bunney_cutout",
+        "santa_cutout",
+        "elf_cutout",
+        "sweet_hearts",
+        "cutesy",
+        "princess",
+        "disco_lights",
+        "wedding",
+        "sticker_face",
+        "flower_crown",
+        "love_bug",
+        "happy_birthday",
+        "cash_money",
+        "slimed",
+        "cowboy_cowgirl",
+        "giraffe",
+        "clown",
+        "easter_chick_cutout",
+        "frosty",
+        "bearded",
+        "leprechaun",
+        "lucky_face",
+        "okay_wig",
+        "influencer",
+        "looks_maxxing",
+        "toothless",
+        "bye_brows",
+        "bowling_ball",
+        "blonde_bleached",
+        "beard",
+        "bob_cut",
+        "buns",
+        "tatted",
+        "mohawk",
+        "braces"
     ]
 };
 
