@@ -1,6 +1,6 @@
 /**
  * Locket Gold VIP - Mở khóa gói RevenueCat
- * Author: LAMDev (dalymmo.com)
+ * Hỗ trợ: Tele @joonwuy
  * Mục đích: Giả lập phản hồi từ RevenueCat để kích hoạt gói Locket Gold VIP vĩnh viễn (locket_1600_1y).
  */
 
@@ -14,7 +14,7 @@ try {
   obj = {};
 }
 
-obj.Attention = "Locket Gold VIP - Kích hoạt thành công bởi LAMDev (dalymmo.com)!";
+obj.Attention = "Locket Gold VIP - Kích hoạt thành công! Hỗ trợ: Tele @joonwuy";
 
 const subscription = {
   auto_resume_date: null,

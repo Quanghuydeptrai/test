@@ -1,6 +1,6 @@
 /**
  * Locket Gold VIP - Xóa ETag Headers
- * Author: LAMDev (dalymmo.com)
+ * Hỗ trợ: Tele @joonwuy
  * Mục đích: Xóa ETag để tránh phản hồi 304 Not Modified từ RevenueCat, luôn nhận phản hồi mới nhất.
  */
 

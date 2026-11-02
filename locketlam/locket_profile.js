@@ -1,6 +1,6 @@
 /**
  * Locket Gold VIP - Giữ Huy hiệu Gold luôn BẬT & Đồng bộ hồ sơ
- * Author: LAMDev (dalymmo.com)
+ * Hỗ trợ: Tele @joonwuy
  * Mục đích:
  * 1. Chặn request changeProfileInfo và trả về badge locket_gold ngay lập tức.
  * 2. Can thiệp response từ API Locket để gán badge locket_gold vào mọi object user profile.

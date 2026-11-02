@@ -1,9 +1,9 @@
 /**
  * Locket Gold VIP - Mở khóa toàn bộ Remote Config (Firebase)
- * Author: LAMDev (dalymmo.com)
+ * Hỗ trợ: Tele @joonwuy
  * Mục đích:
  * - Kích hoạt Locket Gold: Quay video 60s, tải ảnh 2K HD, không giới hạn bạn bè.
- * - Mở khóa kho caption động, bộ lọc màu, nhãn độc quyền LAMDev.
+ * - Mở khóa kho caption động, bộ lọc màu, nhãn độc quyền Tele @joonwuy.
  * - Tắt sạch quảng cáo, tracking, telemetries (Sentry).
  */
 
@@ -59,7 +59,7 @@ if (true) {
     "title": "Lên LocketGold rồi đó 😎",
     "feature_set": [
         {
-            "title": "Locket Gold VIP - LAMDev ✨",
+            "title": "Locket Gold VIP - Tele @joonwuy ✨",
             "body": "Đã kích hoạt thành công Locket Gold VIP 💛",
             "imageURL": "https://raw.githubusercontent.com/Quanghuydeptrai/test/refs/heads/main/assets/welcome_banner.png"
         }
@@ -84,13 +84,13 @@ if (true) {
     unsend_message_enabled: "true",
     lunar_new_year_app_icon_enabled: "true",
     year_of_the_horse_icon_enabled: "true",
-    settings_instagram_url: "https://instagram.com/leanminh2104",
-    settings_tiktok_url: "https://www.tiktok.com/@leanhminh2104",
-    settings_twitter_url: "https://dalymmo.com",
-    help_center_url: "https://locketlam.dalymmo.com/help",
-    safety_center_url: "https://locketlam.dalymmo.com/safety",
-    parent_center_url: "https://locketlam.dalymmo.com",
-    rewarded_referral_rule_url: "https://locketlam.dalymmo.com/aff"
+    settings_instagram_url: "https://t.me/joonwuy",
+    settings_tiktok_url: "https://t.me/joonwuy",
+    settings_twitter_url: "https://t.me/joonwuy",
+    help_center_url: "https://t.me/joonwuy",
+    safety_center_url: "https://t.me/joonwuy",
+    parent_center_url: "https://t.me/joonwuy",
+    rewarded_referral_rule_url: "https://t.me/joonwuy"
   });
 
   // ==========================================
@@ -617,17 +617,17 @@ if (true) {
   });
 
   // ==========================================
-  // 9. Kho Caption độc quyền LAMDev & Overlays
+  // 9. Kho Caption độc quyền Tele @joonwuy & Overlays
   // ==========================================
   const overlaysV2Config = {
     "suggestions_enabled": true
 };
 
   const overlayDynamicCaptions = [
-    "lamdev_vip",
-    "dalymmo_official",
+    "joonwuy_vip",
+    "joonwuy_official",
     "locketlam_gold",
-    "lamdev_whale",
+    "joonwuy_whale",
     "standard",
     "poll",
     "color_palette",
@@ -651,10 +651,10 @@ if (true) {
 
   const overlayItems = [
     {
-        "section": "👑 Độc Quyền LAMDev",
+        "section": "👑 Độc Quyền Tele @joonwuy",
         "items": [
             {
-                "overlay_id": "caption:lamdev_vip",
+                "overlay_id": "caption:joonwuy_vip",
                 "source": "remote",
                 "caption": {
                     "background": {
@@ -669,17 +669,17 @@ if (true) {
                         "type": "emoji"
                     },
                     "max_lines": 1,
-                    "text": "LAMDev",
+                    "text": "Tele @joonwuy",
                     "localized_text": {
-                        "en": "LAMDev",
-                        "vn": "LAMDev"
+                        "en": "Tele @joonwuy",
+                        "vn": "Tele @joonwuy"
                     },
                     "text_color": "#FFFFFF",
                     "type": "static_content"
                 }
             },
             {
-                "overlay_id": "caption:dalymmo_official",
+                "overlay_id": "caption:joonwuy_official",
                 "source": "remote",
                 "caption": {
                     "background": {
@@ -694,10 +694,10 @@ if (true) {
                         "type": "emoji"
                     },
                     "max_lines": 1,
-                    "text": "DaLyMMo.COM",
+                    "text": "Tele @joonwuy",
                     "localized_text": {
-                        "en": "DaLyMMo.COM ",
-                        "vn": "DaLyMMo.COM "
+                        "en": "Tele @joonwuy ",
+                        "vn": "Tele @joonwuy "
                     },
                     "text_color": "#00E5FF",
                     "type": "static_content"
@@ -728,7 +728,7 @@ if (true) {
                 }
             },
             {
-                "overlay_id": "caption:lamdev_whale",
+                "overlay_id": "caption:joonwuy_whale",
                 "source": "remote",
                 "caption": {
                     "background": {
@@ -1130,7 +1130,7 @@ if (true) {
         "section": "🎨 Decorative by Duy Vinh",
         "items": [
             {
-                "overlay_id": "caption:lamdev",
+                "overlay_id": "caption:joonwuy",
                 "source": "remote",
                 "caption": {
                     "background": {
@@ -1141,7 +1141,7 @@ if (true) {
                         ]
                     },
                     "max_lines": 1,
-                    "text": "💻 lamdev",
+                    "text": "💬 @joonwuy",
                     "text_color": "#183153",
                     "type": "static_content"
                 }
