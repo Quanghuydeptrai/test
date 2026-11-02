@@ -152,7 +152,7 @@ if (true) {
     "ultraWide": true,
     "volume_button": true,
     "volumeButton": true,
-    "flash_button": true,
+    "flash_button": false,
     "telephoto": true,
     "srgb": true,
     "lanczos": true,
@@ -174,7 +174,7 @@ if (true) {
     "camera_roll_max_duration": 60,
     "quality_mbps": 0.9,
     "qualityMbps": 0.9,
-    "flash_button": true
+    "flash_button": false
 };
 
   const livePhotosConfig = {
@@ -192,119 +192,58 @@ if (true) {
     "sheet_filters": [
         {
             "title": {
-                "en": "Goofy"
+                "en": "Khung",
+                "vi": "Khung",
+                "vn": "Khung"
             },
             "filter_ids": [
-                "okay_wig",
-                "influencer",
-                "looks_maxxing",
-                "toothless",
-                "bye_brows"
+                "Không gian xanh",
+                "Ngôi sao hồng",
+                "Hải cẩu dangiu",
+                "Shin chan",
+                "Kitty viền hồng",
+                "Hello Kitty"
             ]
         },
         {
             "title": {
-                "en": "Looks"
+                "en": "TikTok",
+                "vi": "TikTok",
+                "vn": "TikTok"
             },
             "filter_ids": [
-                "bowling_ball",
-                "blonde_bleached",
-                "beard",
-                "bob_cut",
-                "buns",
-                "tatted",
-                "mohawk",
-                "braces",
-                "bye_brows"
+                "Trend Tíc Tóc",
+                "Locket Việt Nam"
             ]
         },
         {
             "title": {
-                "en": "Celebrate"
+                "en": "Photobooth",
+                "vi": "Photobooth",
+                "vn": "Photobooth"
             },
             "filter_ids": [
-                "slimed",
-                "princess",
-                "disco_lights",
-                "cash_money",
-                "happy_birthday"
-            ]
-        },
-        {
-            "title": {
-                "en": "Cute"
-            },
-            "filter_ids": [
-                "cutesy",
-                "sticker_face",
-                "flower_crown",
-                "love_bug"
-            ]
-        },
-        {
-            "title": {
-                "en": "Costumes"
-            },
-            "filter_ids": [
-                "wedding",
-                "cowboy_cowgirl",
-                "giraffe",
-                "clown"
-            ]
-        },
-        {
-            "title": {
-                "en": "Holidays"
-            },
-            "filter_ids": [
-                "easter_bunney_cutout",
-                "easter_chick_cutout",
-                "bearded",
-                "leprechaun",
-                "lucky_face",
-                "sweet_hearts",
-                "elf_cutout",
-                "santa_cutout",
-                "frosty"
+                "Khung Hello Kitty",
+                "Locket Việt Nam",
+                "Sao lấp lánh",
+                "Khủng long vàng",
+                "Công chúa"
             ]
         }
     ],
     "picker_filters": [
-        "okay_wig",
-        "influencer",
-        "looks_maxxing",
-        "toothless",
-        "bye_brows",
-        "bowling_ball",
-        "blonde_bleached",
-        "beard",
-        "bob_cut",
-        "buns",
-        "tatted",
-        "mohawk",
-        "braces",
-        "slimed",
-        "princess",
-        "disco_lights",
-        "cash_money",
-        "happy_birthday",
-        "cutesy",
-        "sticker_face",
-        "flower_crown",
-        "love_bug",
-        "wedding",
-        "cowboy_cowgirl",
-        "giraffe",
-        "clown",
-        "easter_bunney_cutout",
-        "easter_chick_cutout",
-        "bearded",
-        "leprechaun",
-        "lucky_face",
-        "sweet_hearts",
-        "elf_cutout",
-        "santa_cutout",
-        "frosty"
+        "Khung Hello Kitty",
+        "Kitty viền hồng",
+        "Shin chan",
+        "Không gian xanh",
+        "Ngôi sao hồng",
+        "Hải cẩu dangiu",
+        "Sao lấp lánh",
+        "Khủng long vàng",
+        "Công chúa",
+        "Trend Tíc Tóc",
+        "Locket Việt Nam",
+        "Hello Kitty"
     ]
 };
 
