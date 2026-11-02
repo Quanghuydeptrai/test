@@ -188,7 +188,7 @@ if (true) {
     "allows_custom_filters": true,
     "show_filter_button": true,
     "sheet_enabled": true,
-    "open_sheet_immediately": true,
+    "open_sheet_immediately": false,
     "sheet_filters": [
         {
             "title": {
@@ -595,8 +595,8 @@ if (true) {
   // 7. Widget, Live Activity & Nhật ký
   // ==========================================
   const widgetFrameEvent = {
-    "uid": "midautumn_2026",
-    "url": "https://i.ibb.co/1Yt1Dzzy/Shin-chan-1.png",
+    "uid": "hello_kitty_2026",
+    "url": "https://raw.githubusercontent.com/Quanghuydeptrai/test/refs/heads/main/assets/frames/hello_kitty.png",
     "use_local_time_zone": true,
     "placement": "below",
     "start_at": "2020-01-01T00:00:00",
