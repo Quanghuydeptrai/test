@@ -21,7 +21,10 @@ function injectBadge(target) {
   ) {
     target.badge = "locket_gold";
     target.badge_tier = "gold";
+    target.tier = "gold";
+    target.subscription_tier = "gold";
     target.is_gold = true;
+    target.is_subscriber = true;
     target.show_badge = true;
   }
 

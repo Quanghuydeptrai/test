@@ -58,9 +58,11 @@ obj.subscriber.entitlements = obj.subscriber.entitlements || {};
 // Đăng ký gói locket_1600_1y
 obj.subscriber.subscriptions["locket_1600_1y"] = subscription;
 
-// Cấp quyền các entitlement Gold / pro / vip
+// Cấp quyền các entitlement Gold / gold / pro / vip / premium
 obj.subscriber.entitlements["Gold"] = entitlement;
+obj.subscriber.entitlements["gold"] = entitlement;
 obj.subscriber.entitlements["pro"] = entitlement;
 obj.subscriber.entitlements["vip"] = entitlement;
+obj.subscriber.entitlements["premium"] = entitlement;
 
 $done({ body: JSON.stringify(obj) });

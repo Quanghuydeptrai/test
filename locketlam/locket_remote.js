@@ -25,6 +25,9 @@ if (true) {
     "locket_views": "enabled",
     "long_captions": "enabled",
     "longer_video": "enabled",
+    "longer_videos": "enabled",
+    "longer_video_recording": "enabled",
+    "video_60s": "enabled",
     "unlimited_friends": "enabled",
     "priority_support": "enabled",
     "profile_badge": "enabled",
@@ -40,7 +43,10 @@ if (true) {
     "camera_theme": true,
     "locket_views": true,
     "remove_ads": true,
-    "custom_widget_frames": true
+    "custom_widget_frames": true,
+    "longer_video": true,
+    "longer_videos": true,
+    "video": true
 };
 
   const paywallConfig = {
@@ -122,6 +128,12 @@ if (true) {
     "goldMaxDuration": 60,
     "max_duration": 60,
     "maxDuration": 60,
+    "default_max_duration": 60,
+    "defaultMaxDuration": 60,
+    "video_max_duration": 60,
+    "videoMaxDuration": 60,
+    "maximum_duration": 60,
+    "maximumDuration": 60,
     "ultra_wide": true,
     "ultraWide": true,
     "volume_button": true,
@@ -141,6 +153,8 @@ if (true) {
     "videoMaxDuration": 60,
     "max_duration": 60,
     "maxDuration": 60,
+    "default_max_duration": 60,
+    "defaultMaxDuration": 60,
     "trim_max_duration": 60,
     "trimMaxDuration": 60,
     "camera_roll_max_duration": 60,
@@ -282,7 +296,7 @@ if (true) {
 
   const cameraVideoRecordingConfig = {
     "default": {
-        "maximum_duration": 30000,
+        "maximum_duration": 60000,
         "size": 1080,
         "file_type": "mp4",
         "video_codec": "h265"
@@ -292,17 +306,65 @@ if (true) {
         "size": 1080,
         "file_type": "mp4",
         "video_codec": "h265"
+    },
+    "free": {
+        "maximum_duration": 60000,
+        "size": 1080,
+        "file_type": "mp4",
+        "video_codec": "h265"
+    },
+    "standard": {
+        "maximum_duration": 60000,
+        "size": 1080,
+        "file_type": "mp4",
+        "video_codec": "h265"
+    },
+    "vip": {
+        "maximum_duration": 60000,
+        "size": 1080,
+        "file_type": "mp4",
+        "video_codec": "h265"
+    },
+    "pro": {
+        "maximum_duration": 60000,
+        "size": 1080,
+        "file_type": "mp4",
+        "video_codec": "h265"
     }
 };
 
   const androidCameraVideoRecordingConfig = {
     "default": {
-        "maximum_duration": 30000,
+        "maximum_duration": 60000,
         "size": 1080,
         "file_type": "mp4",
         "video_codec": "h265"
     },
     "gold": {
+        "maximum_duration": 60000,
+        "size": 1080,
+        "file_type": "mp4",
+        "video_codec": "h265"
+    },
+    "free": {
+        "maximum_duration": 60000,
+        "size": 1080,
+        "file_type": "mp4",
+        "video_codec": "h265"
+    },
+    "standard": {
+        "maximum_duration": 60000,
+        "size": 1080,
+        "file_type": "mp4",
+        "video_codec": "h265"
+    },
+    "vip": {
+        "maximum_duration": 60000,
+        "size": 1080,
+        "file_type": "mp4",
+        "video_codec": "h265"
+    },
+    "pro": {
         "maximum_duration": 60000,
         "size": 1080,
         "file_type": "mp4",
@@ -329,6 +391,15 @@ if (true) {
     trim_max_duration: "60.0",
     gold_max_duration: "60.0",
     goldMaxDuration: "60.0",
+    default_max_duration: "60.0",
+    defaultMaxDuration: "60.0",
+    max_video_length_seconds: "60",
+    video_length_seconds: "60",
+    video_max_length_seconds: "60",
+    max_duration_seconds: "60",
+    video_recording_max_duration: "60.0",
+    camera_recording_max_duration: "60.0",
+    video_duration: "60.0",
     camera_video_recording: JSON.stringify(cameraVideoRecordingConfig),
     android_camera_video_recording: JSON.stringify(androidCameraVideoRecordingConfig),
     photo_quality_balance: "quality",
