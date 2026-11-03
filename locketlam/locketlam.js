@@ -55,14 +55,19 @@ obj.subscriber.management_url = "https://apps.apple.com/account/subscriptions";
 obj.subscriber.subscriptions = obj.subscriber.subscriptions || {};
 obj.subscriber.entitlements = obj.subscriber.entitlements || {};
 
-// Đăng ký gói locket_1600_1y
+// Đăng ký các gói subscriptions
 obj.subscriber.subscriptions["locket_1600_1y"] = subscription;
+obj.subscriber.subscriptions["com.locket.gold.yearly"] = subscription;
+obj.subscriber.subscriptions["com.locket.gold"] = subscription;
+obj.subscriber.subscriptions["locket_gold"] = subscription;
+obj.subscriber.subscriptions["gold_yearly"] = subscription;
 
-// Cấp quyền các entitlement Gold / gold / pro / vip / premium
-obj.subscriber.entitlements["Gold"] = entitlement;
-obj.subscriber.entitlements["gold"] = entitlement;
-obj.subscriber.entitlements["pro"] = entitlement;
-obj.subscriber.entitlements["vip"] = entitlement;
-obj.subscriber.entitlements["premium"] = entitlement;
+// Cấp quyền các entitlement Gold / gold / pro / vip / premium / locket_gold
+const allEntitlements = [
+  "Gold", "gold", "pro", "vip", "premium", "locket_gold", "Locket Gold"
+];
+for (const ent of allEntitlements) {
+  obj.subscriber.entitlements[ent] = entitlement;
+}
 
 $done({ body: JSON.stringify(obj) });
