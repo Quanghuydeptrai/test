@@ -41,13 +41,6 @@ if (true) {
     "holiday_widget_frames": "enabled",
     "holiday_frames": "enabled",
     "event_frames": "enabled",
-    "holiday_effects": "enabled",
-    "camera_filters": "enabled",
-    "camera_filter": "enabled",
-    "filters": "enabled",
-    "effects": "enabled",
-    "photobooth": "enabled",
-    "cutouts": "enabled",
     "streak_recovery": "enabled"
 };
 
@@ -65,11 +58,6 @@ if (true) {
     "holiday_widget_frames": true,
     "holiday_frames": true,
     "event_frames": true,
-    "holiday_effects": true,
-    "camera_filters": true,
-    "filters": true,
-    "effects": true,
-    "photobooth": true,
     "longer_video": true,
     "longer_videos": true,
     "video": true
