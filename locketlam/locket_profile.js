@@ -25,6 +25,10 @@ function injectBadge(target) {
     target.subscription_tier = "gold";
     target.is_gold = true;
     target.is_subscriber = true;
+    target.has_gold = true;
+    target.holiday_effects = true;
+    target.holiday_frames = true;
+    target.camera_filters = true;
     target.show_badge = true;
   }
 

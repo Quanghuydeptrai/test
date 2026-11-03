@@ -62,9 +62,13 @@ obj.subscriber.subscriptions["com.locket.gold"] = subscription;
 obj.subscriber.subscriptions["locket_gold"] = subscription;
 obj.subscriber.subscriptions["gold_yearly"] = subscription;
 
-// Cấp quyền các entitlement Gold / gold / pro / vip / premium / locket_gold
+// Cấp quyền các entitlement Gold / gold / pro / vip / premium / locket_gold / holiday effects
 const allEntitlements = [
-  "Gold", "gold", "pro", "vip", "premium", "locket_gold", "Locket Gold"
+  "Gold", "gold", "pro", "vip", "premium", "locket_gold", "Locket Gold",
+  "holiday_effects", "holiday_effect", "holiday_frames", "holiday_frame",
+  "holiday", "holidays", "camera_filters", "camera_filter", "camera_effects",
+  "effects", "filters", "cutouts", "cutout", "photobooth", "seasonal_effects",
+  "seasonal_frames", "all_access", "plus"
 ];
 for (const ent of allEntitlements) {
   obj.subscriber.entitlements[ent] = entitlement;

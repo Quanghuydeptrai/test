@@ -41,6 +41,20 @@ if (true) {
     "holiday_widget_frames": "enabled",
     "holiday_frames": "enabled",
     "event_frames": "enabled",
+    "holiday_effects": "enabled",
+    "holiday_effect": "enabled",
+    "holiday_filters": "enabled",
+    "camera_filters": "enabled",
+    "camera_filter": "enabled",
+    "camera_effects": "enabled",
+    "effects": "enabled",
+    "filters": "enabled",
+    "cutouts": "enabled",
+    "photobooth": "enabled",
+    "seasonal_effects": "enabled",
+    "seasonal_frames": "enabled",
+    "view_filtered_photos": "enabled",
+    "view_holiday_photos": "enabled",
     "streak_recovery": "enabled"
 };
 
@@ -189,6 +203,10 @@ if (true) {
     "show_filter_button": true,
     "sheet_enabled": true,
     "open_sheet_immediately": false,
+    "requires_gold": false,
+    "gold_only": false,
+    "paywall_enabled": false,
+    "unlocked": true,
     "sheet_filters": [
         {
             "title": {
@@ -623,6 +641,20 @@ if (true) {
 };
 
   Object.assign(obj.entries, {
+    holiday_effects_enabled: "true",
+    holiday_effect_enabled: "true",
+    holiday_filters_enabled: "true",
+    camera_filters_enabled: "true",
+    camera_filter_enabled: "true",
+    camera_effects_enabled: "true",
+    effects_enabled: "true",
+    filters_enabled: "true",
+    cutouts_enabled: "true",
+    photobooth_enabled: "true",
+    seasonal_effects_enabled: "true",
+    seasonal_frames_enabled: "true",
+    view_filtered_photos_enabled: "true",
+    view_holiday_photos_enabled: "true",
     widget_frame_event_enabled: "true",
     ios_widget_frame_event_enabled: "true",
     android_widget_frame_event_enabled: "true",
