@@ -8,11 +8,17 @@
  */
 
 const ua = ($request && $request.headers && ($request.headers["User-Agent"] || $request.headers["user-agent"])) || "";
-let obj = JSON.parse($response.body);
+let obj = {};
+try {
+  obj = ($response && $response.body) ? JSON.parse($response.body) : {};
+} catch (e) {
+  obj = {};
+}
 
 // Luôn áp dụng cho project locket-4252a
 if (true) {
   obj.Attention = "Chúc mừng bạn! Vui lòng không bán hoặc chia sẻ cho người khác!";
+  obj.state = "UPDATE";
   obj.entries = obj.entries || {};
 
   // ==========================================
@@ -95,7 +101,7 @@ if (true) {
         {
             "title": "Locket Gold VIP - Tele @joonwuy ✨",
             "body": "Đã kích hoạt thành công Locket Gold VIP 💛",
-            "imageURL": "https://raw.githubusercontent.com/Quanghuydeptrai/test/refs/heads/main/assets/welcome_banner.png"
+            "imageURL": "https://cdn.jsdelivr.net/gh/Quanghuydeptrai/test@main/assets/welcome_banner.png"
         }
     ],
     "primary_button_title": "Xong",
@@ -610,7 +616,7 @@ if (true) {
   // ==========================================
   const widgetFrameEvent = {
     "uid": "hello_kitty_2026",
-    "url": "https://raw.githubusercontent.com/Quanghuydeptrai/test/refs/heads/main/assets/frames/hello_kitty.png",
+    "url": "https://cdn.jsdelivr.net/gh/Quanghuydeptrai/test@main/assets/frames/hello_kitty.png",
     "use_local_time_zone": true,
     "placement": "below",
     "start_at": "2020-01-01T00:00:00",

@@ -1,30 +1,21 @@
 /**
- * Locket Gold VIP - Xóa ETag Headers
+ * Locket Gold VIP - Xóa ETag & Cache Headers
  * Hỗ trợ: Tele @joonwuy
- * Mục đích: Xóa ETag để tránh phản hồi 304 Not Modified từ RevenueCat, luôn nhận phản hồi mới nhất.
+ * Mục đích: Xóa ETag và If-None-Match để tránh phản hồi 304 / NO_CHANGE từ RevenueCat và Firebase Remote Config.
  */
 
-function setHeaderValue(headers, key, value) {
-  const lowerKey = key.toLowerCase();
-  if (lowerKey in headers) {
-    headers[lowerKey] = value;
-  } else {
-    headers[key] = value;
+const modifiedHeaders = ($request && $request.headers) ? Object.assign({}, $request.headers) : {};
+const headersToDelete = new Set([
+  "x-revenuecat-etag",
+  "if-none-match",
+  "if-modified-since",
+  "etag"
+]);
+
+for (const key of Object.keys(modifiedHeaders)) {
+  if (headersToDelete.has(key.toLowerCase())) {
+    delete modifiedHeaders[key];
   }
 }
-
-const modifiedHeaders = ($request && $request.headers) ? $request.headers : {};
-
-// Làm rỗng các giá trị header ETag
-setHeaderValue(modifiedHeaders, "X-RevenueCat-ETag", "");
-setHeaderValue(modifiedHeaders, "x-revenuecat-etag", "");
-setHeaderValue(modifiedHeaders, "If-None-Match", "");
-setHeaderValue(modifiedHeaders, "if-none-match", "");
-
-// Xóa hoàn toàn các trường ETag khỏi request headers
-delete modifiedHeaders["X-RevenueCat-ETag"];
-delete modifiedHeaders["x-revenuecat-etag"];
-delete modifiedHeaders["If-None-Match"];
-delete modifiedHeaders["if-none-match"];
 
 $done({ headers: modifiedHeaders });
