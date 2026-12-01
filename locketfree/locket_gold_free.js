@@ -1,10 +1,12 @@
 /**
  * Locket Gold Free (Rewarded Referrals) - Shadowrocket Script
  * Hỗ trợ: Tele @joonwuy
- * Mục đích: Chỉ kích hoạt hiển thị chương trình "Nhận Locket Gold miễn phí! (Mời bạn bè)".
- * Không giả lập Gold/RevenueCat.
+ * Mục đích:
+ * 1. Xóa sạch cache/entitlement Gold trên RevenueCat để Locket trở về trạng thái Free.
+ * 2. Bật trạng thái đủ điều kiện hiển thị chương trình "Nhận Locket Gold miễn phí! (Mời bạn bè)".
  */
 
+const url = $request ? String($request.url || "") : "";
 let body = $response ? $response.body : null;
 
 function patchReferralNode(node) {
@@ -76,12 +78,50 @@ function patchReferralNode(node) {
   }
 }
 
+function stripGoldFlags(node, depth = 0) {
+  if (!node || typeof node !== "object" || depth > 8) return;
+  if (Array.isArray(node)) {
+    for (let i = 0; i < node.length; i++) stripGoldFlags(node[i], depth + 1);
+    return;
+  }
+  if ("is_gold" in node) node.is_gold = false;
+  if ("has_gold" in node) node.has_gold = false;
+  if ("is_subscriber" in node) node.is_subscriber = false;
+  if ("has_gold_subscription" in node) node.has_gold_subscription = false;
+  if ("badge" in node && node.badge === "locket_gold") node.badge = null;
+  if ("subscription_status" in node) node.subscription_status = "inactive";
+  for (const k of Object.keys(node)) {
+    if (node[k] && typeof node[k] === "object") stripGoldFlags(node[k], depth + 1);
+  }
+}
+
 if (body) {
   try {
     const parsed = JSON.parse(body);
     if (parsed && typeof parsed === "object") {
-      patchReferralNode(parsed);
-      body = JSON.stringify(parsed);
+      if (url.includes("revenuecat.com") || url.includes("rc-backup.com")) {
+        // Ép RevenueCat SDK xóa cache Gold trên máy để về tài khoản Free
+        parsed.subscriber = parsed.subscriber || {};
+        parsed.subscriber.entitlements = {};
+        parsed.subscriber.subscriptions = {};
+        parsed.subscriber.non_subscriptions = {};
+        parsed.subscriber.other_purchases = {};
+        delete parsed.code;
+        delete parsed.message;
+        body = JSON.stringify(parsed);
+      } else if (
+        url.includes("getLinkBasedRewardedReferralSenderState") ||
+        url.includes("fetchRewardedReferrals") ||
+        url.includes("rewardedReferralOp") ||
+        url.includes("linkBasedRewardedReferralSenderPhoneOp")
+      ) {
+        patchReferralNode(parsed);
+        body = JSON.stringify(parsed);
+      } else {
+        // Xóa badge/cờ Gold trên API Locket để app không ẩn mục Mời bạn bè
+        stripGoldFlags(parsed);
+        body = JSON.stringify(parsed);
+      }
     }
   } catch (_) {}
 }
